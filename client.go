@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	defaultBaseURL    = "https://turboapi.ai/api/v1"
+	defaultBaseURL    = "https://api.turboapi.ai/api/v1"
 	defaultTimeout    = 30 * time.Second
 	defaultPollInt    = 2 * time.Second
 	defaultPollTimout = 300 * time.Second
